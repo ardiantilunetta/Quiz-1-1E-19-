@@ -25,5 +25,11 @@ public class caseMethod1 {
         int uas2 = sc.nextInt();
         System.out.print("Nilai tugas\t: ");
         int tugas2 = sc.nextInt();
+
+        double nilaiAkhir1 = (uts1*0.3)+(uas1*0.4)+(tugas1*0.3);
+        double nilaiAkhir2 = (uts2*0.3)+(uas2*0.4)+(tugas2*0.3);
+        
     }
+    
+    
 }
