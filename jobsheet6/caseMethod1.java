@@ -31,6 +31,14 @@ public class caseMethod1 {
         
     }
     
+    public static String statusMatkul(double nilaiAkhir) {
+        if (nilaiAkhir>=60) {
+            return "LULUS";
+        } else {
+            return "TIDAK LULUS";
+        }
+    }
+
     public static String nilaiHuruf(double nilaiAkhir) {
         if (nilaiAkhir>80 && nilaiAkhir<=100) {
             return "A";
