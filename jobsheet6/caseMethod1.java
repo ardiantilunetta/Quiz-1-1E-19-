@@ -36,6 +36,18 @@ public class caseMethod1 {
         System.out.println("----------------------------------------------------------------------------------------------------");
         System.out.println("Algoritma dan Pemrograman\t"+uts1+"\t"+uas1+"\t"+tugas1+"\t"+nilaiAkhir1+"\t\t"+nilaiHuruf(nilaiAkhir1)+"\t\t"+statusMatkul(nilaiAkhir1));
         System.out.println("Struktur Data\t\t\t"+uts2+"\t"+uas2+"\t"+tugas2+"\t"+nilaiAkhir2+"\t\t"+nilaiHuruf(nilaiAkhir2)+"\t\t"+statusMatkul(nilaiAkhir2));
+
+        double rataNilaiAkhir = (nilaiAkhir1+nilaiAkhir2)/2;
+        System.out.println("\nRata-Rata Nilai Akhir\t: "+rataNilaiAkhir);
+        if (nilaiAkhir1>=60 && nilaiAkhir2>=60) {
+            if (rataNilaiAkhir>=70) {
+                System.out.println("Status Semester\t\t: LULUS");
+            } else {
+                System.out.println("Status Semester\t\t: TIDAK LULUS");
+            }
+        } else {
+            System.out.println("Status Semester\t\t: TIDAK LULUS");
+        }
     }
     
     public static String statusMatkul(double nilaiAkhir) {
