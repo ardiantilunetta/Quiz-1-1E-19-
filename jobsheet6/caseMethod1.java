@@ -31,5 +31,22 @@ public class caseMethod1 {
         
     }
     
+    public static String nilaiHuruf(double nilaiAkhir) {
+        if (nilaiAkhir>80 && nilaiAkhir<=100) {
+            return "A";
+        } else if (nilaiAkhir>73 && nilaiAkhir<=80) {
+            return "B+";
+        } else if (nilaiAkhir>65 && nilaiAkhir<=73) {
+            return "B";
+        } else if (nilaiAkhir>60 && nilaiAkhir<=65) {
+            return "C+";
+        } else if (nilaiAkhir>50 && nilaiAkhir<=60) {
+            return "C";
+        } else if (nilaiAkhir>39 && nilaiAkhir<=50) {
+            return "D";
+        } else {
+            return "E";
+        }
+    }
     
 }
