@@ -18,7 +18,7 @@ public class caseMethod1 {
         System.out.print("Nilai tugas\t: ");
         int tugas1 = sc.nextInt();
 
-        System.out.println("----- Mata Kuliah 2 : Struktur Data-----");
+        System.out.println("----- Mata Kuliah 2 : Struktur Data -----");
         System.out.print("Nilai UTS\t: ");
         int uts2 = sc.nextInt();
         System.out.print("Nilai UAS\t: ");
@@ -32,6 +32,10 @@ public class caseMethod1 {
         System.out.println("\n===== HASIL PENILAIAN AKADEMIK =====");
         System.out.println("Nama\t: "+nama);
         System.out.println("NIM\t: "+nim);
+        System.out.println("\nMata Kuliah\t\t\tUTS\tUAS\tTugas\tNilai Akhir\tNilai Huruf\tStatus");
+        System.out.println("----------------------------------------------------------------------------------------------------");
+        System.out.println("Algoritma dan Pemrograman\t"+uts1+"\t"+uas1+"\t"+tugas1+"\t"+nilaiAkhir1+"\t\t"+nilaiHuruf(nilaiAkhir1)+"\t\t"+statusMatkul(nilaiAkhir1));
+        System.out.println("Struktur Data\t\t\t"+uts2+"\t"+uas2+"\t"+tugas2+"\t"+nilaiAkhir2+"\t\t"+nilaiHuruf(nilaiAkhir2)+"\t\t"+statusMatkul(nilaiAkhir2));
     }
     
     public static String statusMatkul(double nilaiAkhir) {
