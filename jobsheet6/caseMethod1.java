@@ -29,6 +29,9 @@ public class caseMethod1 {
         double nilaiAkhir1 = (uts1*0.3)+(uas1*0.4)+(tugas1*0.3);
         double nilaiAkhir2 = (uts2*0.3)+(uas2*0.4)+(tugas2*0.3);
         
+        System.out.println("\n===== HASIL PENILAIAN AKADEMIK =====");
+        System.out.println("Nama\t: "+nama);
+        System.out.println("NIM\t: "+nim);
     }
     
     public static String statusMatkul(double nilaiAkhir) {
