@@ -10,12 +10,20 @@ public class caseMethod1 {
         System.out.print("Masukkan NIM mahasiswa\t: ");
         long nim = sc.nextLong();
 
-        System.out.println("----- Mata Kuliah 1 : Algoritma dan Pemrograman-----");
+        System.out.println("----- Mata Kuliah 1 : Algoritma dan Pemrograman -----");
         System.out.print("Nilai UTS\t: ");
-        int uts = sc.nextInt();
+        int uts1 = sc.nextInt();
         System.out.print("Nilai UAS\t: ");
-        int uas = sc.nextInt();
+        int uas1 = sc.nextInt();
         System.out.print("Nilai tugas\t: ");
-        int tugas = sc.nextInt();
+        int tugas1 = sc.nextInt();
+
+        System.out.println("----- Mata Kuliah 2 : Struktur Data-----");
+        System.out.print("Nilai UTS\t: ");
+        int uts2 = sc.nextInt();
+        System.out.print("Nilai UAS\t: ");
+        int uas2 = sc.nextInt();
+        System.out.print("Nilai tugas\t: ");
+        int tugas2 = sc.nextInt();
     }
 }
